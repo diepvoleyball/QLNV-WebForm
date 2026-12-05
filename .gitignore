@@ -11,3 +11,10 @@ packages/
 *.log
 # Dữ liệu nhạy cảm
 ConnectionStrings.config
+<connectionStrings configSource="ConnectionStrings.config" />
+<!-- ConnectionStrings.config (khong commit) -->
+<connectionStrings>
+  <add name="QLNVConnection"
+       connectionString="Data Source=.;Initial Catalog=QLNV;Integrated Security=True"
+       providerName="System.Data.SqlClient" />
+</connectionStrings>
